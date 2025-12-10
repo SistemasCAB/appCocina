@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "31950776154",
+    "project_id": "notificaciones-push-enfermeria",
+    "storage_bucket": "notificaciones-push-enfermeria.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:31950776154:android:90d39e390b06696dd93563",
+        "android_client_info": {
+          "package_name": "com.clinicaadventista.PushCAB"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0Vda15HeiaDm6b-N6gZzy_JVO_dz-XaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:31950776154:android:9ea9a575f166588fd93563",
+        "android_client_info": {
+          "package_name": "org.clinicaadventista.Cocina"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0Vda15HeiaDm6b-N6gZzy_JVO_dz-XaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:31950776154:android:31913c381ec82af6d93563",
+        "android_client_info": {
+          "package_name": "org.clinicaadventista.Enfermeria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0Vda15HeiaDm6b-N6gZzy_JVO_dz-XaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

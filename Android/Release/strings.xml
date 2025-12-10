@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <string name="google_api_key">AIzaSyA0Vda15HeiaDm6b-N6gZzy_JVO_dz-XaY</string>
+    <string name="project_id">notificaciones-push-enfermeria</string>
+    <string name="google_app_id">1:31950776154:android:9ea9a575f166588fd93563</string>
+    <string name="gcm_defaultSenderId">31950776154</string>
+    <string name="fcm_fallback_notification_channel_label" translatable="false">Notification channel for Firebase</string>
+</resources>

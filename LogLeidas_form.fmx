@@ -1,0 +1,182 @@
+object formLogLeidas: TformLogLeidas
+  Left = 0
+  Top = 0
+  ClientHeight = 717
+  ClientWidth = 477
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 3
+  object rectanguloFondo: TRectangle
+    Align = Client
+    Fill.Kind = Gradient
+    Fill.Gradient.Points = <
+      item
+        Color = xFF9CD7F5
+        Offset = 0.000000000000000000
+      end
+      item
+        Color = xFFFCFCFC
+        Offset = 0.521739125251770000
+      end>
+    Fill.Gradient.StartPosition.X = 0.500000000000000000
+    Fill.Gradient.StartPosition.Y = 1.000000000000000000
+    Fill.Gradient.StopPosition.X = 0.499999970197677600
+    Fill.Gradient.StopPosition.Y = 0.000000000000000000
+    Padding.Left = 10.000000000000000000
+    Padding.Right = 10.000000000000000000
+    Size.Width = 477.000000000000000000
+    Size.Height = 717.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Kind = None
+    object lyCabecera: TLayout
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 10.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Margins.Bottom = 5.000000000000000000
+      Position.X = 15.000000000000000000
+      Position.Y = 10.000000000000000000
+      Size.Width = 447.000000000000000000
+      Size.Height = 71.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      object Layout1: TLayout
+        Align = Client
+        Size.Width = 447.000000000000000000
+        Size.Height = 71.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        object titulo: TLabel
+          Align = Client
+          StyledSettings = [Family]
+          Size.Width = 399.000000000000000000
+          Size.Height = 71.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          TextSettings.Font.StyleExt = {00070000000000000004000000}
+          TextSettings.FontColor = xFF00558C
+          TextSettings.HorzAlign = Center
+          Text = 'Registro de lectura de la notificaci'#243'n'
+          TabOrder = 4
+        end
+        object Button1: TButton
+          Align = Left
+          Position.Y = 12.000000000000000000
+          Size.Width = 48.000000000000000000
+          Size.Height = 48.000000000000000000
+          Size.PlatformDefault = False
+          StyleLookup = 'backtoolbutton'
+          TabOrder = 5
+          Text = 'Button1'
+          OnClick = Button1Click
+        end
+      end
+    end
+    object lyNotificacion: TLayout
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 15.000000000000000000
+      Position.Y = 86.000000000000000000
+      Size.Width = 447.000000000000000000
+      Size.Height = 41.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 2
+      object lbIdNotificacion: TLabel
+        Align = Client
+        AutoSize = True
+        StyledSettings = [Family, FontColor]
+        Size.Width = 447.000000000000000000
+        Size.Height = 37.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 17.000000000000000000
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+        Text = '999999'
+        TabOrder = 1
+      end
+      object Rectangle2: TRectangle
+        Align = Bottom
+        Fill.Color = xFF1394D7
+        Position.Y = 39.000000000000000000
+        Size.Width = 447.000000000000000000
+        Size.Height = 2.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+      end
+      object Rectangle1: TRectangle
+        Align = Top
+        Fill.Color = xFF1394D7
+        Size.Width = 447.000000000000000000
+        Size.Height = 2.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+      end
+    end
+    object contenedor: TVertScrollBox
+      Align = Client
+      Size.Width = 457.000000000000000000
+      Size.Height = 590.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 5
+      Viewport.Width = 457.000000000000000000
+      Viewport.Height = 590.000000000000000000
+      object memo: TMemo
+        Touch.InteractiveGestures = [Pan, LongTap, DoubleTap]
+        DataDetectorTypes = []
+        Align = Client
+        Size.Width = 457.000000000000000000
+        Size.Height = 590.000000000000000000
+        Size.PlatformDefault = False
+        TabOrder = 0
+        Viewport.Width = 449.000000000000000000
+        Viewport.Height = 582.000000000000000000
+      end
+    end
+  end
+  object leidaPor: TFDMemTable
+    FieldDefs = <>
+    IndexDefs = <>
+    FetchOptions.AssignedValues = [evMode]
+    FetchOptions.Mode = fmAll
+    ResourceOptions.AssignedValues = [rvSilentMode]
+    ResourceOptions.SilentMode = True
+    UpdateOptions.AssignedValues = [uvUpdateChngFields, uvUpdateMode, uvLockMode, uvLockPoint, uvLockWait, uvRefreshMode, uvFetchGeneratorsPoint, uvCheckRequired, uvCheckReadOnly, uvCheckUpdatable]
+    UpdateOptions.LockWait = True
+    UpdateOptions.FetchGeneratorsPoint = gpNone
+    UpdateOptions.CheckRequired = False
+    StoreDefs = True
+    Left = 280
+    Top = 424
+    object leidaPorfecha: TDateTimeField
+      FieldName = 'fecha'
+      DisplayFormat = 'dd-mm-yyyy hh:nn:ss'
+    end
+    object leidaPoridDispositivo: TIntegerField
+      FieldName = 'idDispositivo'
+    end
+    object leidaPornombreDispositivo: TStringField
+      FieldName = 'nombreDispositivo'
+      Size = 255
+    end
+    object leidaPoridAplicacion: TIntegerField
+      FieldName = 'idAplicacion'
+    end
+    object leidaPornombreAplicacion: TStringField
+      FieldName = 'nombreAplicacion'
+      Size = 255
+    end
+    object leidaPordniUsuario: TStringField
+      FieldName = 'dniUsuario'
+      Size = 255
+    end
+    object leidaPornombreUsuario: TStringField
+      FieldName = 'nombreUsuario'
+      Size = 255
+    end
+    object leidaPorapellidoUsuario: TStringField
+      FieldName = 'apellidoUsuario'
+      Size = 255
+    end
+  end
+end
